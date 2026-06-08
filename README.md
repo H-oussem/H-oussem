@@ -1,6 +1,6 @@
 # Hi there, I'm Houssem Sassi! 👋
 
-[cite_start]I am a Computer Science student at ESSTHS, University of Sousse, focused on full-stack web development, software engineering, and automation[cite: 7, 12]. I enjoy building practical, high-quality applications that solve real-world problems and optimize daily workflows.
+I am a Computer Science student at ESSTHS, University of Sousse, focused on full-stack web development, software engineering, and automation. I enjoy building practical, high-quality applications that solve real-world problems and optimize daily workflows.
 
 ---
 
@@ -20,30 +20,30 @@
 ### 🚀 Featured Projects
 
 #### 📂 [WorkSphere — Internal Workspace Platform](https://github.com/H-oussem/Workshpere)
-* [cite_start]**Overview:** A centralized collaborative platform designed for small to mid-sized companies (5-50 employees) to replace fragmented communication workflows[cite: 37].
-* [cite_start]**Architecture & Backend:** Built with a scalable architecture using **Node.js, Express, Prisma, and PostgreSQL 17**[cite: 38]. [cite_start]Implemented secure user authentication using **JWT in httpOnly cookies**, bcrypt password hashing, and role-based access control (RBAC)[cite: 40].
-* [cite_start]**Real-time Ecosystem:** Integrated real-time messaging updates through **Socket.io** and engineered peer-to-peer 1-on-1 voice calls via **WebRTC**[cite: 38, 41].
-* [cite_start]**Frontend:** Built a fully responsive client-side interface using **React + Vite** and **Zustand** for state management, featuring an interactive Kanban board, shared calendar, and live dashboard widgets[cite: 38, 39].
+* **Overview:** A centralized collaborative platform designed for small to mid-sized companies (5-50 employees) to replace fragmented communication workflows.
+* **Architecture & Backend:** Built with a scalable architecture using **Node.js, Express, Prisma, and PostgreSQL 17**. Implemented secure user authentication using **JWT in httpOnly cookies**, bcrypt password hashing, and role-based access control (RBAC).
+* **Real-time Ecosystem:** Integrated real-time messaging updates through **Socket.io** and engineered peer-to-peer 1-on-1 voice calls via **WebRTC**.
+* **Frontend:** Built a fully responsive client-side interface using **React + Vite** and **Zustand** for state management, featuring an interactive Kanban board, shared calendar, and live dashboard widgets.
 
 #### 🍔 [pro_pfe — Restaurant Rating & Management Platform](https://github.com/H-oussem)
-* [cite_start]**Overview:** Full web application for restaurant administration, user authentication, and rating systems built following a strict **Model-View-Controller (MVC)** architectural pattern[cite: 44].
-* [cite_start]**Tech Stack:** Developed using **Tailwind CSS, Bootstrap, JavaScript, PHP, Python, and MySQL**[cite: 45]. [cite_start]Handled dynamic configurations and visual resources via JSON, XML, and SVG assets[cite: 46, 47].
-* [cite_start]**Security & UI:** Applied rigorous security testing during development to counter major vulnerabilities, documenting fixes for **SQL injection, XSS, and CSRF**[cite: 49, 51]. [cite_start]Enhanced user interactions by implementing fluid UI animations with **GSAP**[cite: 48].
+* **Overview:** Full web application for restaurant administration, user authentication, and rating systems built following a strict **Model-View-Controller (MVC)** architectural pattern.
+* **Tech Stack:** Developed using **Tailwind CSS, Bootstrap, JavaScript, PHP, Python, and MySQL**. Handled dynamic configurations and visual resources via JSON, XML, and SVG assets.
+* **Security & UI:** Applied rigorous security testing during development to counter major vulnerabilities, documenting fixes for **SQL injection, XSS, and CSRF**. Enhanced user interactions by implementing fluid UI animations with **GSAP**.
 
 #### 🤖 [Studerz Daily Login Bot — Cloud Automation](https://github.com/H-oussem)
-* [cite_start]**Overview:** A resilient automation script designed to execute daily tasks headless in the cloud[cite: 54, 56].
-* [cite_start]**Implementation:** Built using **Python** and **Playwright**, and fully deployed as an automated scheduled workflow through **GitHub Actions**[cite: 56].
-* [cite_start]**Reliability & Security:** Features an exponential backoff retry system and automated failure screenshots for quick remote debugging[cite: 57, 59]. [cite_start]Secured sensitive credentials utilizing **GitHub Repository Secrets**[cite: 58].
+* **Overview:** A resilient automation script designed to execute daily tasks headless in the cloud.
+* **Implementation:** Built using **Python** and **Playwright**, and fully deployed as an automated scheduled workflow through **GitHub Actions**.
+* **Reliability & Security:** Features an exponential backoff retry system and automated failure screenshots for quick remote debugging. Secured sensitive credentials utilizing **GitHub Repository Secrets**.
 
 ---
 
 ### 🏆 Academic Achievements & Timeline
-* [cite_start]**Academic Excellence:** Completed my 2nd year of Bachelor's Degree in Computer Science with **Honors** at ESSTHS[cite: 13].
-* [cite_start]**Hackathons:** Secured **3rd place** nationally in the AI Challenge at the 24-hour **Nuit de l'Info** competition[cite: 81, 83].
-* [cite_start]**Industry Experience:** Worked as an automation intern at **Dräxlmaier Group**, where I designed an advanced Excel automation tool for logistical Total Cost of Ownership (TCO) tracking[cite: 24, 25].
+* **Academic Excellence:** Completed my 2nd year of Bachelor's Degree in Computer Science with **Honors** at ESSTHS.
+* **Hackathons:** Secured **3rd place** nationally in the AI Challenge at the 24-hour **Nuit de l'Info** competition.
+* **Industry Experience:** Worked as an automation intern at **Dräxlmaier Group**, where I designed an advanced Excel automation tool for logistical Total Cost of Ownership (TCO) tracking.
 
 ---
 
 ### 📬 Connect with Me
-- [cite_start]**LinkedIn:** [linkedin.com/in/Houssem-Sassi](https://linkedin.com/in/Houssem-Sassi) [cite: 5]
-- [cite_start]**Email:** [housse.sassii@gmail.com](mailto:housse.sassii@gmail.com) [cite: 3]
+- **LinkedIn:** [linkedin.com/in/Houssem-Sassi](https://linkedin.com/in/Houssem-Sassi)
+- **Email:** [housse.sassii@gmail.com](mailto:housse.sassii@gmail.com)
