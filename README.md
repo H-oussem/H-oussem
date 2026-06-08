@@ -1,5 +1,7 @@
 # Hi there, I'm Houssem Sassi! 👋
 
+**Open to internship / junior software engineering opportunities**
+
 I am a Computer Science student at ESSTHS, University of Sousse, focused on full-stack web development, software engineering, and automation. I enjoy building practical, high-quality applications that solve real-world problems and optimize daily workflows.
 
 ---
@@ -19,7 +21,7 @@ I am a Computer Science student at ESSTHS, University of Sousse, focused on full
 
 ### 🚀 Featured Projects
 
-#### 📂 [WorkSphere — Internal Workspace Platform](https://github.com/H-oussem/Workshpere)
+#### 📂 [WorkSphere — Internal Workspace Platform](https://github.com/H-oussem/WorkSphere)
 * **Overview:** A centralized collaborative platform designed for small to mid-sized companies (5-50 employees) to replace fragmented communication workflows.
 * **Architecture & Backend:** Built with a scalable architecture using **Node.js, Express, Prisma, and PostgreSQL 17**. Implemented secure user authentication using **JWT in httpOnly cookies**, bcrypt password hashing, and role-based access control (RBAC).
 * **Real-time Ecosystem:** Integrated real-time messaging updates through **Socket.io** and engineered peer-to-peer 1-on-1 voice calls via **WebRTC**.
